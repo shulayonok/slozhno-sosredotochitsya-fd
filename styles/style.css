@@ -96,7 +96,6 @@
   padding: 1.5px 13px;
   text-transform: lowercase;
   color: var(--nav-color);
-  cursor: pointer;
 }
 
 .header__theme-menu-button:hover {
