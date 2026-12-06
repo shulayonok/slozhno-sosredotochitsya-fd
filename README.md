@@ -51,10 +51,6 @@ slozhno-sosredotochitsya-fd/
 │   ├── cover-image-dark.png       # Фон тёмной темы
 │   ├── cover-image-light.png      # Фон светлой темы
 │   └── ...                        # Иллюстрации для галереи
-├── screenshots/                   # Скриншоты для README
-│   ├── desktop-dark.jpg
-│   ├── desktop-light.jpg
-│   └── mobile-dark.jpg
 ├── scripts/
 │   └── script.js                  # Логика переключения тем
 ├── styles/
